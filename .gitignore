@@ -1,0 +1,17 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+
+# Environment Variables
+.env
+.env.local
+*.env
+
+# System Files
+.DS_Store
